@@ -1,34 +1,34 @@
 {
-  "checked_at": "2026-12-07T12:03:16.796016+08:00",
+  "checked_at": "2026-12-14T18:30:48.324780+08:00",
   "repo": "polymarket-bot",
   "services": {
     "polymarket_gamma": {
       "status": "ok",
-      "latency_ms": 23
+      "latency_ms": 21
     },
     "coingecko": {
       "status": "ok",
-      "latency_ms": 71
+      "latency_ms": 76
     },
     "fred": {
       "status": "ok",
-      "latency_ms": 233
+      "latency_ms": 206
     },
     "groq": {
       "status": "ok",
-      "latency_ms": 94
+      "latency_ms": 79
     },
     "gemini": {
       "status": "ok",
-      "latency_ms": 72
+      "latency_ms": 64
     },
     "cerebras": {
       "status": "ok",
-      "latency_ms": 51
+      "latency_ms": 47
     },
     "telegram": {
       "status": "ok",
-      "latency_ms": 259
+      "latency_ms": 305
     }
   }
 }
